@@ -261,12 +261,12 @@ async def get_overview():
         total_credit = df_users['credit_limit'].sum()
         
         return {
-            "total_users": users_count,
-            "total_transactions": transactions_count,
-            "default_rate": round(default_rate, 2),
-            "avg_credit_utilization": round(avg_utilization, 2),
+            "total_users": int(users_count),
+            "total_transactions": int(transactions_count),
+            "default_rate": float(round(default_rate, 2)),
+            "avg_credit_utilization": float(round(avg_utilization, 2)),
             "fraud_cases": int(fraud_cases),
-            "total_credit_extended": round(total_credit, 2)
+            "total_credit_extended": float(round(total_credit, 2))
         }
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
