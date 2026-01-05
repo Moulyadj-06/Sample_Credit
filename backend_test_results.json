@@ -1,0 +1,1199 @@
+{
+  "summary": {
+    "total_tests": 9,
+    "passed_tests": 8,
+    "failed_tests": 1,
+    "success_rate": 88.88888888888889
+  },
+  "detailed_results": [
+    {
+      "test_name": "Root API Endpoint",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.098355",
+      "response_data": {
+        "message": "CreditRisk.AI API",
+        "version": "1.0.0"
+      },
+      "error": null
+    },
+    {
+      "test_name": "Data Generation",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.297781",
+      "response_data": {
+        "status": "success",
+        "message": "Data generated successfully",
+        "users_created": 50,
+        "transactions_created": 1500,
+        "risk_scores_calculated": 50
+      },
+      "error": null
+    },
+    {
+      "test_name": "Analytics Overview",
+      "success": false,
+      "timestamp": "2026-01-05T18:03:32.352384",
+      "response_data": {
+        "raw_response": "Internal Server Error"
+      },
+      "error": "Expected status 200, got 520. Response: Internal Server Error"
+    },
+    {
+      "test_name": "Risk Segmentation",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.391204",
+      "response_data": {
+        "risk_distribution": [
+          {
+            "risk_level": "low",
+            "count": 24
+          },
+          {
+            "risk_level": "medium",
+            "count": 23
+          },
+          {
+            "risk_level": "high",
+            "count": 3
+          }
+        ],
+        "user_details": [
+          {
+            "user_id": "198bbe07-5737-4d17-ab00-78f18c869117",
+            "name": "Mrs. Krista Schmidt",
+            "risk_level": "medium",
+            "risk_score": 65,
+            "default_probability": 0.65,
+            "credit_limit": 5000,
+            "utilization_rate": 0.7
+          },
+          {
+            "user_id": "b9f37bd4-9797-4382-ab30-5af8ff777d13",
+            "name": "Christopher Mclaughlin",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 50000,
+            "utilization_rate": 0.3
+          },
+          {
+            "user_id": "75252b1d-07d6-4d90-b326-876a5491796e",
+            "name": "Michelle Murray",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 50000,
+            "utilization_rate": 0.26
+          },
+          {
+            "user_id": "8285916e-ab3c-4f45-9f4d-b1a7f03d715e",
+            "name": "Bethany Hansen",
+            "risk_level": "medium",
+            "risk_score": 60,
+            "default_probability": 0.6,
+            "credit_limit": 50000,
+            "utilization_rate": 0.74
+          },
+          {
+            "user_id": "943f801a-d4ec-4f49-b4e8-9b046a870adc",
+            "name": "Patty Walker",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 15000,
+            "utilization_rate": 0.58
+          },
+          {
+            "user_id": "7fc56302-e9b3-483a-8758-1243af628924",
+            "name": "Rodney Smith",
+            "risk_level": "medium",
+            "risk_score": 40,
+            "default_probability": 0.4,
+            "credit_limit": 15000,
+            "utilization_rate": 0.8
+          },
+          {
+            "user_id": "e28e9c1f-945b-448e-bd0d-4e656c03838b",
+            "name": "David Alexander",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 25000,
+            "utilization_rate": 0.57
+          },
+          {
+            "user_id": "52647b1c-6628-4a1a-8de7-6d1ff9b31609",
+            "name": "Frank Austin",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 50000,
+            "utilization_rate": 0.27
+          },
+          {
+            "user_id": "10677171-7654-45d8-b68b-c47aafe85ed7",
+            "name": "Nicholas Wood",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 15000,
+            "utilization_rate": 0.16
+          },
+          {
+            "user_id": "b6420a50-9f14-41e4-9418-39b02dad8f2f",
+            "name": "Jeremy White",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 25000,
+            "utilization_rate": 0.92
+          },
+          {
+            "user_id": "1966e757-bca7-4db2-a43f-3ec6a5e45c11",
+            "name": "Ashley Hammond DVM",
+            "risk_level": "low",
+            "risk_score": 25,
+            "default_probability": 0.25,
+            "credit_limit": 50000,
+            "utilization_rate": 0.17
+          },
+          {
+            "user_id": "b3b095b6-6092-4131-ac16-154803d4cbc3",
+            "name": "Matthew Bowen",
+            "risk_level": "medium",
+            "risk_score": 40,
+            "default_probability": 0.4,
+            "credit_limit": 10000,
+            "utilization_rate": 0.7
+          },
+          {
+            "user_id": "cd88fb36-7aa2-425f-aa55-aef191099ea0",
+            "name": "Jessica Carpenter",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 15000,
+            "utilization_rate": 0.84
+          },
+          {
+            "user_id": "820d2f38-8429-420e-ae11-17c15bf724c8",
+            "name": "Jason Jones",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 25000,
+            "utilization_rate": 0.25
+          },
+          {
+            "user_id": "8b75f7be-3be6-47f7-8a23-14b5f0d56ba2",
+            "name": "Austin Terrell",
+            "risk_level": "medium",
+            "risk_score": 55,
+            "default_probability": 0.55,
+            "credit_limit": 15000,
+            "utilization_rate": 0.5
+          },
+          {
+            "user_id": "ab175413-d939-4e2f-82b8-7b87ea9843a4",
+            "name": "Andrew Sanchez",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 5000,
+            "utilization_rate": 0.92
+          },
+          {
+            "user_id": "d2067337-90d7-42f6-a66c-95f5f6d5d5bf",
+            "name": "Ian Dawson",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 50000,
+            "utilization_rate": 0.37
+          },
+          {
+            "user_id": "583b40a2-2d5c-49c8-b68c-337b30869442",
+            "name": "Alexander Williams",
+            "risk_level": "medium",
+            "risk_score": 55,
+            "default_probability": 0.55,
+            "credit_limit": 10000,
+            "utilization_rate": 0.92
+          },
+          {
+            "user_id": "3c0e4cab-ba42-4811-b718-2d9847afd386",
+            "name": "Jessica Bishop",
+            "risk_level": "low",
+            "risk_score": 5,
+            "default_probability": 0.05,
+            "credit_limit": 5000,
+            "utilization_rate": 0.21
+          },
+          {
+            "user_id": "3936b31d-e6eb-4c95-ade0-882d427d37e0",
+            "name": "Mary Sullivan",
+            "risk_level": "high",
+            "risk_score": 75,
+            "default_probability": 0.75,
+            "credit_limit": 25000,
+            "utilization_rate": 0.94
+          },
+          {
+            "user_id": "ac4cf155-07f4-4798-8060-8e65febe904d",
+            "name": "Heather Jenkins",
+            "risk_level": "low",
+            "risk_score": 25,
+            "default_probability": 0.25,
+            "credit_limit": 50000,
+            "utilization_rate": 0.59
+          },
+          {
+            "user_id": "70e0361d-e6af-4beb-a711-c8b8e21813ff",
+            "name": "Michael Castillo",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 25000,
+            "utilization_rate": 0.88
+          },
+          {
+            "user_id": "c9c3126f-c8ad-4be3-8cb3-214757d6fb32",
+            "name": "Joel Castro",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 5000,
+            "utilization_rate": 0.16
+          },
+          {
+            "user_id": "e95abd91-16b2-4f56-8163-066329b0f630",
+            "name": "Daniel Taylor",
+            "risk_level": "medium",
+            "risk_score": 65,
+            "default_probability": 0.65,
+            "credit_limit": 5000,
+            "utilization_rate": 0.63
+          },
+          {
+            "user_id": "fce2563b-0a66-425f-92e6-2309d6869154",
+            "name": "Jonathan Johnson",
+            "risk_level": "high",
+            "risk_score": 85,
+            "default_probability": 0.85,
+            "credit_limit": 5000,
+            "utilization_rate": 0.8
+          },
+          {
+            "user_id": "c7441403-bb9d-4400-a9a0-d3a5bdbd2cd5",
+            "name": "Sonya Andrews",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 50000,
+            "utilization_rate": 0.22
+          },
+          {
+            "user_id": "35301b2d-13ab-4664-9fc8-d1641f3fdfbc",
+            "name": "Teresa Gardner",
+            "risk_level": "low",
+            "risk_score": 35,
+            "default_probability": 0.35,
+            "credit_limit": 50000,
+            "utilization_rate": 0.68
+          },
+          {
+            "user_id": "27017e2d-f766-4968-9424-4fa201c022e9",
+            "name": "Richard Floyd",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 15000,
+            "utilization_rate": 0.88
+          },
+          {
+            "user_id": "33c7c5f5-5cfc-456d-be0f-eee3ed7e1cd3",
+            "name": "Jessica Turner",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 5000,
+            "utilization_rate": 0.29
+          },
+          {
+            "user_id": "c6eef46a-f128-4c86-8be1-9b7bd6947c9e",
+            "name": "Tyrone Robinson",
+            "risk_level": "low",
+            "risk_score": 5,
+            "default_probability": 0.05,
+            "credit_limit": 5000,
+            "utilization_rate": 0.29
+          },
+          {
+            "user_id": "66b94188-6273-4b18-8f54-87d856fddc20",
+            "name": "Tamara Ortega",
+            "risk_level": "high",
+            "risk_score": 75,
+            "default_probability": 0.75,
+            "credit_limit": 50000,
+            "utilization_rate": 0.82
+          },
+          {
+            "user_id": "210f6746-6e83-48ac-9cf2-dc8aa900e79d",
+            "name": "Lauren Bennett",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 5000,
+            "utilization_rate": 0.45
+          },
+          {
+            "user_id": "81485f8d-2036-4e4a-9046-a2b18eb430d6",
+            "name": "Michael Chang",
+            "risk_level": "low",
+            "risk_score": 25,
+            "default_probability": 0.25,
+            "credit_limit": 25000,
+            "utilization_rate": 0.49
+          },
+          {
+            "user_id": "ee266f3a-adf6-408f-ae56-aa72442f9281",
+            "name": "Timothy Perez",
+            "risk_level": "low",
+            "risk_score": 5,
+            "default_probability": 0.05,
+            "credit_limit": 15000,
+            "utilization_rate": 0.35
+          },
+          {
+            "user_id": "9825deff-d919-42b0-a1d8-4176c2954892",
+            "name": "Joshua Porter",
+            "risk_level": "medium",
+            "risk_score": 55,
+            "default_probability": 0.55,
+            "credit_limit": 5000,
+            "utilization_rate": 0.89
+          },
+          {
+            "user_id": "a3ffa162-9e74-4cda-84e9-7722c2627727",
+            "name": "Chad Anderson",
+            "risk_level": "medium",
+            "risk_score": 55,
+            "default_probability": 0.55,
+            "credit_limit": 5000,
+            "utilization_rate": 0.88
+          },
+          {
+            "user_id": "9eba9ea7-6e9f-4e70-94f5-8134c24551f0",
+            "name": "Natasha Esparza",
+            "risk_level": "low",
+            "risk_score": 15,
+            "default_probability": 0.15,
+            "credit_limit": 10000,
+            "utilization_rate": 0.76
+          },
+          {
+            "user_id": "836cf576-4492-4ef8-b51b-06ef12c52852",
+            "name": "Ruth Hall",
+            "risk_level": "medium",
+            "risk_score": 55,
+            "default_probability": 0.55,
+            "credit_limit": 10000,
+            "utilization_rate": 0.6
+          },
+          {
+            "user_id": "75dcda00-b01c-40cb-a83a-baef8084cbfc",
+            "name": "Jason Harris",
+            "risk_level": "low",
+            "risk_score": 15,
+            "default_probability": 0.15,
+            "credit_limit": 15000,
+            "utilization_rate": 0.76
+          },
+          {
+            "user_id": "baeead89-d819-4b3a-98de-029ba8e6669b",
+            "name": "Gregory Sims",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 15000,
+            "utilization_rate": 0.55
+          },
+          {
+            "user_id": "426e2afe-bdb2-4fef-bcfa-430affc58d0f",
+            "name": "Jamie Johnson",
+            "risk_level": "low",
+            "risk_score": 25,
+            "default_probability": 0.25,
+            "credit_limit": 5000,
+            "utilization_rate": 0.42
+          },
+          {
+            "user_id": "75fd225e-c4aa-411f-9944-250a8331bb18",
+            "name": "Christine Mcintosh",
+            "risk_level": "medium",
+            "risk_score": 60,
+            "default_probability": 0.6,
+            "credit_limit": 50000,
+            "utilization_rate": 0.64
+          },
+          {
+            "user_id": "717898c3-dded-430a-9677-a7f7fcd9f157",
+            "name": "Andrew Kelley",
+            "risk_level": "low",
+            "risk_score": 30,
+            "default_probability": 0.3,
+            "credit_limit": 15000,
+            "utilization_rate": 0.39
+          },
+          {
+            "user_id": "b04dd0b6-d46e-44ef-9232-2fae0142f0aa",
+            "name": "Betty Ford",
+            "risk_level": "medium",
+            "risk_score": 55,
+            "default_probability": 0.55,
+            "credit_limit": 10000,
+            "utilization_rate": 0.6
+          },
+          {
+            "user_id": "a5884d02-9c90-4ae2-8a3a-e0a6ae5957fb",
+            "name": "Dr. Johnny Garcia",
+            "risk_level": "low",
+            "risk_score": 25,
+            "default_probability": 0.25,
+            "credit_limit": 25000,
+            "utilization_rate": 0.57
+          },
+          {
+            "user_id": "a6b35940-b4a6-47f3-a6fb-9ec8988b4166",
+            "name": "Manuel Terrell",
+            "risk_level": "low",
+            "risk_score": 5,
+            "default_probability": 0.05,
+            "credit_limit": 10000,
+            "utilization_rate": 0.57
+          },
+          {
+            "user_id": "3d294dea-6155-4d16-9608-2c9cd140f14a",
+            "name": "Adam Hamilton",
+            "risk_level": "low",
+            "risk_score": 5,
+            "default_probability": 0.05,
+            "credit_limit": 5000,
+            "utilization_rate": 0.35
+          },
+          {
+            "user_id": "16046d94-c4e8-4e74-b064-41f6fcd64263",
+            "name": "Cory Stone",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 25000,
+            "utilization_rate": 0.89
+          },
+          {
+            "user_id": "60668efd-bcc5-4aec-b403-8cea6649ea20",
+            "name": "Jeffrey Cooper",
+            "risk_level": "medium",
+            "risk_score": 50,
+            "default_probability": 0.5,
+            "credit_limit": 25000,
+            "utilization_rate": 0.93
+          },
+          {
+            "user_id": "1d3896b8-b841-41d8-91d8-f51df8b53c9b",
+            "name": "Jason Miller III",
+            "risk_level": "low",
+            "risk_score": 5,
+            "default_probability": 0.05,
+            "credit_limit": 10000,
+            "utilization_rate": 0.58
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "test_name": "Fraud Detection",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.436034",
+      "response_data": {
+        "fraud_alerts": [
+          {
+            "user_id": "b9f37bd4-9797-4382-ab30-5af8ff777d13",
+            "name": "Christopher Mclaughlin",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "75252b1d-07d6-4d90-b326-876a5491796e",
+            "name": "Michelle Murray",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "8285916e-ab3c-4f45-9f4d-b1a7f03d715e",
+            "name": "Bethany Hansen",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "e28e9c1f-945b-448e-bd0d-4e656c03838b",
+            "name": "David Alexander",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "52647b1c-6628-4a1a-8de7-6d1ff9b31609",
+            "name": "Frank Austin",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "b6420a50-9f14-41e4-9418-39b02dad8f2f",
+            "name": "Jeremy White",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "1966e757-bca7-4db2-a43f-3ec6a5e45c11",
+            "name": "Ashley Hammond DVM",
+            "fraud_score": 100.0,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "820d2f38-8429-420e-ae11-17c15bf724c8",
+            "name": "Jason Jones",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "d2067337-90d7-42f6-a66c-95f5f6d5d5bf",
+            "name": "Ian Dawson",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "583b40a2-2d5c-49c8-b68c-337b30869442",
+            "name": "Alexander Williams",
+            "fraud_score": 70.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "3936b31d-e6eb-4c95-ade0-882d427d37e0",
+            "name": "Mary Sullivan",
+            "fraud_score": 100.0,
+            "risk_level": "high"
+          },
+          {
+            "user_id": "ac4cf155-07f4-4798-8060-8e65febe904d",
+            "name": "Heather Jenkins",
+            "fraud_score": 100.0,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "70e0361d-e6af-4beb-a711-c8b8e21813ff",
+            "name": "Michael Castillo",
+            "fraud_score": 70.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "c9c3126f-c8ad-4be3-8cb3-214757d6fb32",
+            "name": "Joel Castro",
+            "fraud_score": 70.0,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "e95abd91-16b2-4f56-8163-066329b0f630",
+            "name": "Daniel Taylor",
+            "fraud_score": 80.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "fce2563b-0a66-425f-92e6-2309d6869154",
+            "name": "Jonathan Johnson",
+            "fraud_score": 73.33,
+            "risk_level": "high"
+          },
+          {
+            "user_id": "c7441403-bb9d-4400-a9a0-d3a5bdbd2cd5",
+            "name": "Sonya Andrews",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "35301b2d-13ab-4664-9fc8-d1641f3fdfbc",
+            "name": "Teresa Gardner",
+            "fraud_score": 100.0,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "66b94188-6273-4b18-8f54-87d856fddc20",
+            "name": "Tamara Ortega",
+            "fraud_score": 100.0,
+            "risk_level": "high"
+          },
+          {
+            "user_id": "210f6746-6e83-48ac-9cf2-dc8aa900e79d",
+            "name": "Lauren Bennett",
+            "fraud_score": 63.33,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "81485f8d-2036-4e4a-9046-a2b18eb430d6",
+            "name": "Michael Chang",
+            "fraud_score": 83.33,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "426e2afe-bdb2-4fef-bcfa-430affc58d0f",
+            "name": "Jamie Johnson",
+            "fraud_score": 70.0,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "75fd225e-c4aa-411f-9944-250a8331bb18",
+            "name": "Christine Mcintosh",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "717898c3-dded-430a-9677-a7f7fcd9f157",
+            "name": "Andrew Kelley",
+            "fraud_score": 63.33,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "a5884d02-9c90-4ae2-8a3a-e0a6ae5957fb",
+            "name": "Dr. Johnny Garcia",
+            "fraud_score": 100.0,
+            "risk_level": "low"
+          },
+          {
+            "user_id": "16046d94-c4e8-4e74-b064-41f6fcd64263",
+            "name": "Cory Stone",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          },
+          {
+            "user_id": "60668efd-bcc5-4aec-b403-8cea6649ea20",
+            "name": "Jeffrey Cooper",
+            "fraud_score": 100.0,
+            "risk_level": "medium"
+          }
+        ],
+        "fraud_patterns": [
+          {
+            "pattern": "Late Night Transactions",
+            "count": 440
+          },
+          {
+            "pattern": "High Value Transactions (>5000)",
+            "count": 360
+          },
+          {
+            "pattern": "Suspicious Users",
+            "count": 27
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "test_name": "Credit Recommendations",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.476778",
+      "response_data": {
+        "recommendations": [
+          {
+            "user_id": "943f801a-d4ec-4f49-b4e8-9b046a870adc",
+            "name": "Patty Walker",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 40,
+            "late_payments": 10
+          },
+          {
+            "user_id": "10677171-7654-45d8-b68b-c47aafe85ed7",
+            "name": "Nicholas Wood",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 17,
+            "late_payments": 5
+          },
+          {
+            "user_id": "1966e757-bca7-4db2-a43f-3ec6a5e45c11",
+            "name": "Ashley Hammond DVM",
+            "risk_level": "low",
+            "credit_limit": 50000,
+            "recommended_limit": 75000.0,
+            "limit_change": 25000.0,
+            "action": "Increase",
+            "on_time_payments": 10,
+            "late_payments": 1
+          },
+          {
+            "user_id": "cd88fb36-7aa2-425f-aa55-aef191099ea0",
+            "name": "Jessica Carpenter",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 10,
+            "late_payments": 0
+          },
+          {
+            "user_id": "ab175413-d939-4e2f-82b8-7b87ea9843a4",
+            "name": "Andrew Sanchez",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 36,
+            "late_payments": 1
+          },
+          {
+            "user_id": "3c0e4cab-ba42-4811-b718-2d9847afd386",
+            "name": "Jessica Bishop",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 14,
+            "late_payments": 1
+          },
+          {
+            "user_id": "3936b31d-e6eb-4c95-ade0-882d427d37e0",
+            "name": "Mary Sullivan",
+            "risk_level": "high",
+            "credit_limit": 25000,
+            "recommended_limit": 17500.0,
+            "limit_change": -7500.0,
+            "action": "Decrease",
+            "on_time_payments": 20,
+            "late_payments": 1
+          },
+          {
+            "user_id": "ac4cf155-07f4-4798-8060-8e65febe904d",
+            "name": "Heather Jenkins",
+            "risk_level": "low",
+            "credit_limit": 50000,
+            "recommended_limit": 75000.0,
+            "limit_change": 25000.0,
+            "action": "Increase",
+            "on_time_payments": 41,
+            "late_payments": 0
+          },
+          {
+            "user_id": "c9c3126f-c8ad-4be3-8cb3-214757d6fb32",
+            "name": "Joel Castro",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 17,
+            "late_payments": 3
+          },
+          {
+            "user_id": "fce2563b-0a66-425f-92e6-2309d6869154",
+            "name": "Jonathan Johnson",
+            "risk_level": "high",
+            "credit_limit": 5000,
+            "recommended_limit": 3500.0,
+            "limit_change": -1500.0,
+            "action": "Decrease",
+            "on_time_payments": 37,
+            "late_payments": 11
+          },
+          {
+            "user_id": "35301b2d-13ab-4664-9fc8-d1641f3fdfbc",
+            "name": "Teresa Gardner",
+            "risk_level": "low",
+            "credit_limit": 50000,
+            "recommended_limit": 75000.0,
+            "limit_change": 25000.0,
+            "action": "Increase",
+            "on_time_payments": 13,
+            "late_payments": 0
+          },
+          {
+            "user_id": "27017e2d-f766-4968-9424-4fa201c022e9",
+            "name": "Richard Floyd",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 12,
+            "late_payments": 1
+          },
+          {
+            "user_id": "33c7c5f5-5cfc-456d-be0f-eee3ed7e1cd3",
+            "name": "Jessica Turner",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 26,
+            "late_payments": 10
+          },
+          {
+            "user_id": "c6eef46a-f128-4c86-8be1-9b7bd6947c9e",
+            "name": "Tyrone Robinson",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 31,
+            "late_payments": 2
+          },
+          {
+            "user_id": "66b94188-6273-4b18-8f54-87d856fddc20",
+            "name": "Tamara Ortega",
+            "risk_level": "high",
+            "credit_limit": 50000,
+            "recommended_limit": 35000.0,
+            "limit_change": -15000.0,
+            "action": "Decrease",
+            "on_time_payments": 20,
+            "late_payments": 3
+          },
+          {
+            "user_id": "210f6746-6e83-48ac-9cf2-dc8aa900e79d",
+            "name": "Lauren Bennett",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 20,
+            "late_payments": 1
+          },
+          {
+            "user_id": "81485f8d-2036-4e4a-9046-a2b18eb430d6",
+            "name": "Michael Chang",
+            "risk_level": "low",
+            "credit_limit": 25000,
+            "recommended_limit": 37500.0,
+            "limit_change": 12500.0,
+            "action": "Increase",
+            "on_time_payments": 46,
+            "late_payments": 0
+          },
+          {
+            "user_id": "ee266f3a-adf6-408f-ae56-aa72442f9281",
+            "name": "Timothy Perez",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 9,
+            "late_payments": 2
+          },
+          {
+            "user_id": "9eba9ea7-6e9f-4e70-94f5-8134c24551f0",
+            "name": "Natasha Esparza",
+            "risk_level": "low",
+            "credit_limit": 10000,
+            "recommended_limit": 15000.0,
+            "limit_change": 5000.0,
+            "action": "Increase",
+            "on_time_payments": 28,
+            "late_payments": 2
+          },
+          {
+            "user_id": "75dcda00-b01c-40cb-a83a-baef8084cbfc",
+            "name": "Jason Harris",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 12,
+            "late_payments": 2
+          },
+          {
+            "user_id": "baeead89-d819-4b3a-98de-029ba8e6669b",
+            "name": "Gregory Sims",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 37,
+            "late_payments": 0
+          },
+          {
+            "user_id": "426e2afe-bdb2-4fef-bcfa-430affc58d0f",
+            "name": "Jamie Johnson",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 39,
+            "late_payments": 6
+          },
+          {
+            "user_id": "717898c3-dded-430a-9677-a7f7fcd9f157",
+            "name": "Andrew Kelley",
+            "risk_level": "low",
+            "credit_limit": 15000,
+            "recommended_limit": 22500.0,
+            "limit_change": 7500.0,
+            "action": "Increase",
+            "on_time_payments": 25,
+            "late_payments": 4
+          },
+          {
+            "user_id": "a5884d02-9c90-4ae2-8a3a-e0a6ae5957fb",
+            "name": "Dr. Johnny Garcia",
+            "risk_level": "low",
+            "credit_limit": 25000,
+            "recommended_limit": 37500.0,
+            "limit_change": 12500.0,
+            "action": "Increase",
+            "on_time_payments": 34,
+            "late_payments": 0
+          },
+          {
+            "user_id": "a6b35940-b4a6-47f3-a6fb-9ec8988b4166",
+            "name": "Manuel Terrell",
+            "risk_level": "low",
+            "credit_limit": 10000,
+            "recommended_limit": 15000.0,
+            "limit_change": 5000.0,
+            "action": "Increase",
+            "on_time_payments": 14,
+            "late_payments": 1
+          },
+          {
+            "user_id": "3d294dea-6155-4d16-9608-2c9cd140f14a",
+            "name": "Adam Hamilton",
+            "risk_level": "low",
+            "credit_limit": 5000,
+            "recommended_limit": 7500.0,
+            "limit_change": 2500.0,
+            "action": "Increase",
+            "on_time_payments": 42,
+            "late_payments": 6
+          },
+          {
+            "user_id": "1d3896b8-b841-41d8-91d8-f51df8b53c9b",
+            "name": "Jason Miller III",
+            "risk_level": "low",
+            "credit_limit": 10000,
+            "recommended_limit": 15000.0,
+            "limit_change": 5000.0,
+            "action": "Increase",
+            "on_time_payments": 39,
+            "late_payments": 3
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "test_name": "Transaction Patterns",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.524795",
+      "response_data": {
+        "hourly_distribution": [
+          {
+            "hour": 0,
+            "count": 56
+          },
+          {
+            "hour": 1,
+            "count": 77
+          },
+          {
+            "hour": 2,
+            "count": 71
+          },
+          {
+            "hour": 3,
+            "count": 85
+          },
+          {
+            "hour": 4,
+            "count": 55
+          },
+          {
+            "hour": 5,
+            "count": 55
+          },
+          {
+            "hour": 6,
+            "count": 65
+          },
+          {
+            "hour": 7,
+            "count": 41
+          },
+          {
+            "hour": 8,
+            "count": 63
+          },
+          {
+            "hour": 9,
+            "count": 58
+          },
+          {
+            "hour": 10,
+            "count": 67
+          },
+          {
+            "hour": 11,
+            "count": 65
+          },
+          {
+            "hour": 12,
+            "count": 56
+          },
+          {
+            "hour": 13,
+            "count": 54
+          },
+          {
+            "hour": 14,
+            "count": 53
+          },
+          {
+            "hour": 15,
+            "count": 67
+          },
+          {
+            "hour": 16,
+            "count": 45
+          },
+          {
+            "hour": 17,
+            "count": 60
+          },
+          {
+            "hour": 18,
+            "count": 60
+          },
+          {
+            "hour": 19,
+            "count": 60
+          },
+          {
+            "hour": 20,
+            "count": 64
+          },
+          {
+            "hour": 21,
+            "count": 72
+          },
+          {
+            "hour": 22,
+            "count": 66
+          },
+          {
+            "hour": 23,
+            "count": 85
+          }
+        ],
+        "category_distribution": [
+          {
+            "merchant_category": "Bills",
+            "count": 171,
+            "total_amount": 599828.33
+          },
+          {
+            "merchant_category": "Education",
+            "count": 205,
+            "total_amount": 648157.37
+          },
+          {
+            "merchant_category": "Entertainment",
+            "count": 203,
+            "total_amount": 737580.18
+          },
+          {
+            "merchant_category": "Food",
+            "count": 173,
+            "total_amount": 654589.22
+          },
+          {
+            "merchant_category": "Fuel",
+            "count": 217,
+            "total_amount": 805469.11
+          },
+          {
+            "merchant_category": "Healthcare",
+            "count": 190,
+            "total_amount": 659963.79
+          },
+          {
+            "merchant_category": "Shopping",
+            "count": 164,
+            "total_amount": 516269.85
+          },
+          {
+            "merchant_category": "Travel",
+            "count": 177,
+            "total_amount": 653432.14
+          }
+        ],
+        "device_distribution": [
+          {
+            "device_type": "Desktop",
+            "count": 526
+          },
+          {
+            "device_type": "Mobile",
+            "count": 497
+          },
+          {
+            "device_type": "POS",
+            "count": 477
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "test_name": "Model Performance",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.571253",
+      "response_data": {
+        "performance_metrics": {
+          "total_predictions": 50,
+          "high_risk_users": 3,
+          "medium_risk_users": 23,
+          "low_risk_users": 24,
+          "model_accuracy": 0.895,
+          "precision": 0.811,
+          "recall": 0.812,
+          "f1_score": 0.774,
+          "fraud_detection_rate": 0.946
+        }
+      },
+      "error": null
+    },
+    {
+      "test_name": "CSV Export",
+      "success": true,
+      "timestamp": "2026-01-05T18:03:32.612506",
+      "response_data": {
+        "csv_data": "user_id,risk_level,risk_score,default_probability,fraud_score,credit_utilization,on_time_payments,late_payments,recommended_limit,name,age,city,account_created,credit_limit,utilization_rate\n198bbe07-5737-4d17-ab00-78f18c869117,medium,65,0.65,53.33,0.7,17,5,5000.0,Mrs. Krista Schmidt,42,Ashleyton,2025-08-27,5000,0.7\nb9f37bd4-9797-4382-ab30-5af8ff777d13,medium,50,0.5,100.0,0.3,19,7,50000.0,Christopher Mclaughlin,21,Darrellton,2024-05-28,50000,0.3\n75252b1d-07d6-4d90-b326-876a5491796e,medium,50,0.5,100.0,0.26,25,3,50000.0,Michelle Murray,63,Port Anthony,2025-10-15,50000,0.26\n8285916e-ab3c-4f45-9f4d-b1a7f03d715e,medium,60,0.6,100.0,0.74,45,0,50000.0,Bethany Hansen,45,Lake Jennifermouth,2025-09-23,50000,0.74\n943f801a-d4ec-4f49-b4e8-9b046a870adc,low,30,0.3,43.33,0.58,40,10,22500.0,Patty Walker,56,North Gregorystad,2025-04-23,15000,0.58\n7fc56302-e9b3-483a-8758-1243af628924,medium,40,0.4,40.0,0.8,12,4,15000.0,Rodney Smith,42,Charlesview,2025-09-25,15000,0.8\ne28e9c1f-945b-448e-bd0d-4e656c03838b,medium,50,0.5,100.0,0.57,31,11,25000.0,David Alexander,45,East Edward,2024-06-03,25000,0.57\n52647b1c-6628-4a1a-8de7-6d1ff9b31609,medium,50,0.5,100.0,0.27,31,12,50000.0,Frank Austin,57,Debbieside,2025-08-04,50000,0.27\n10677171-7654-45d8-b68b-c47aafe85ed7,low,30,0.3,43.33,0.16,17,5,22500.0,Nicholas Wood,43,Lake David,2024-02-06,15000,0.16\nb6420a50-9f14-41e4-9418-39b02dad8f2f,medium,50,0.5,100.0,0.92,28,5,25000.0,Jeremy White,59,South Shanefurt,2025-05-23,25000,0.92\n1966e757-bca7-4db2-a43f-3ec6a5e45c11,low,25,0.25,100.0,0.17,10,1,75000.0,Ashley Hammond DVM,55,Kylemouth,2024-07-16,50000,0.17\nb3b095b6-6092-4131-ac16-154803d4cbc3,medium,40,0.4,13.33,0.7,30,9,10000.0,Matthew Bowen,31,Judyfurt,2024-01-22,10000,0.7\ncd88fb36-7aa2-425f-aa55-aef191099ea0,low,30,0.3,40.0,0.84,10,0,22500.0,Jessica Carpenter,24,Lindachester,2025-05-16,15000,0.84\n820d2f38-8429-420e-ae11-17c15bf724c8,medium,50,0.5,100.0,0.25,9,1,25000.0,Jason Jones,43,South Thomasfort,2024-11-17,25000,0.25\n8b75f7be-3be6-47f7-8a23-14b5f0d56ba2,medium,55,0.55,53.33,0.5,16,6,15000.0,Austin Terrell,44,East Robertmouth,2024-09-29,15000,0.5\nab175413-d939-4e2f-82b8-7b87ea9843a4,low,30,0.3,60.0,0.92,36,1,7500.0,Andrew Sanchez,35,Sanderston,2024-07-01,5000,0.92\nd2067337-90d7-42f6-a66c-95f5f6d5d5bf,medium,50,0.5,100.0,0.37,29,1,50000.0,Ian Dawson,53,North Richard,2025-07-01,50000,0.37\n583b40a2-2d5c-49c8-b68c-337b30869442,medium,55,0.55,70.0,0.92,40,9,10000.0,Alexander Williams,26,New Timothy,2025-02-14,10000,0.92\n3c0e4cab-ba42-4811-b718-2d9847afd386,low,5,0.05,20.0,0.21,14,1,7500.0,Jessica Bishop,26,Mackenzieborough,2024-07-11,5000,0.21\n3936b31d-e6eb-4c95-ade0-882d427d37e0,high,75,0.75,100.0,0.94,20,1,17500.0,Mary Sullivan,64,Port Stephanieside,2024-02-15,25000,0.94\nac4cf155-07f4-4798-8060-8e65febe904d,low,25,0.25,100.0,0.59,41,0,75000.0,Heather Jenkins,63,Chavezborough,2024-07-11,50000,0.59\n70e0361d-e6af-4beb-a711-c8b8e21813ff,medium,50,0.5,70.0,0.88,38,0,25000.0,Michael Castillo,50,Bryanfort,2024-11-10,25000,0.88\nc9c3126f-c8ad-4be3-8cb3-214757d6fb32,low,30,0.3,70.0,0.16,17,3,7500.0,Joel Castro,47,Smithshire,2024-03-28,5000,0.16\ne95abd91-16b2-4f56-8163-066329b0f630,medium,65,0.65,80.0,0.63,23,8,5000.0,Daniel Taylor,58,New Nicoleview,2024-01-24,5000,0.63\nfce2563b-0a66-425f-92e6-2309d6869154,high,85,0.85,73.33,0.8,37,11,3500.0,Jonathan Johnson,50,West Dustinbury,2025-03-31,5000,0.8\nc7441403-bb9d-4400-a9a0-d3a5bdbd2cd5,medium,50,0.5,100.0,0.22,33,9,50000.0,Sonya Andrews,51,Jessebury,2024-09-22,50000,0.22\n35301b2d-13ab-4664-9fc8-d1641f3fdfbc,low,35,0.35,100.0,0.68,13,0,75000.0,Teresa Gardner,24,Derekton,2025-02-24,50000,0.68\n27017e2d-f766-4968-9424-4fa201c022e9,low,30,0.3,23.33,0.88,12,1,22500.0,Richard Floyd,37,Karatown,2025-03-13,15000,0.88\n33c7c5f5-5cfc-456d-be0f-eee3ed7e1cd3,low,30,0.3,43.33,0.29,26,10,7500.0,Jessica Turner,35,North Chadhaven,2024-06-22,5000,0.29\nc6eef46a-f128-4c86-8be1-9b7bd6947c9e,low,5,0.05,50.0,0.29,31,2,7500.0,Tyrone Robinson,22,Vincentland,2025-04-10,5000,0.29\n66b94188-6273-4b18-8f54-87d856fddc20,high,75,0.75,100.0,0.82,20,3,35000.0,Tamara Ortega,48,Lake Paulborough,2024-10-24,50000,0.82\n210f6746-6e83-48ac-9cf2-dc8aa900e79d,low,30,0.3,63.33,0.45,20,1,7500.0,Lauren Bennett,65,Erinfurt,2024-05-24,5000,0.45\n81485f8d-2036-4e4a-9046-a2b18eb430d6,low,25,0.25,83.33,0.49,46,0,37500.0,Michael Chang,50,Kellymouth,2024-07-27,25000,0.49\nee266f3a-adf6-408f-ae56-aa72442f9281,low,5,0.05,20.0,0.35,9,2,22500.0,Timothy Perez,26,New Michaelport,2025-01-28,15000,0.35\n9825deff-d919-42b0-a1d8-4176c2954892,medium,55,0.55,43.33,0.89,38,12,5000.0,Joshua Porter,22,Jenniferstad,2025-01-16,5000,0.89\na3ffa162-9e74-4cda-84e9-7722c2627727,medium,55,0.55,40.0,0.88,36,14,5000.0,Chad Anderson,25,New Jeffreychester,2024-08-06,5000,0.88\n9eba9ea7-6e9f-4e70-94f5-8134c24551f0,low,15,0.15,46.67,0.76,28,2,15000.0,Natasha Esparza,24,Lake Davidborough,2025-01-07,10000,0.76\n836cf576-4492-4ef8-b51b-06ef12c52852,medium,55,0.55,53.33,0.6,11,3,10000.0,Ruth Hall,27,Port Howard,2025-05-22,10000,0.6\n75dcda00-b01c-40cb-a83a-baef8084cbfc,low,15,0.15,46.67,0.76,12,2,22500.0,Jason Harris,60,East Lori,2024-08-03,15000,0.76\nbaeead89-d819-4b3a-98de-029ba8e6669b,low,30,0.3,56.67,0.55,37,0,22500.0,Gregory Sims,25,Jamesview,2024-01-17,15000,0.55\n426e2afe-bdb2-4fef-bcfa-430affc58d0f,low,25,0.25,70.0,0.42,39,6,7500.0,Jamie Johnson,55,Kimberlyport,2025-06-07,5000,0.42\n75fd225e-c4aa-411f-9944-250a8331bb18,medium,60,0.6,100.0,0.64,32,1,50000.0,Christine Mcintosh,45,Monicaberg,2024-08-16,50000,0.64\n717898c3-dded-430a-9677-a7f7fcd9f157,low,30,0.3,63.33,0.39,25,4,22500.0,Andrew Kelley,46,Bradleyland,2024-03-19,15000,0.39\nb04dd0b6-d46e-44ef-9232-2fae0142f0aa,medium,55,0.55,56.67,0.6,16,5,10000.0,Betty Ford,45,East Julie,2024-05-18,10000,0.6\na5884d02-9c90-4ae2-8a3a-e0a6ae5957fb,low,25,0.25,100.0,0.57,34,0,37500.0,Dr. Johnny Garcia,43,Nortonview,2024-08-11,25000,0.57\na6b35940-b4a6-47f3-a6fb-9ec8988b4166,low,5,0.05,13.33,0.57,14,1,15000.0,Manuel Terrell,58,Brandonborough,2024-03-28,10000,0.57\n3d294dea-6155-4d16-9608-2c9cd140f14a,low,5,0.05,60.0,0.35,42,6,7500.0,Adam Hamilton,33,South Laurahaven,2024-10-19,5000,0.35\n16046d94-c4e8-4e74-b064-41f6fcd64263,medium,50,0.5,100.0,0.89,26,1,25000.0,Cory Stone,39,Port Kathleen,2026-01-04,25000,0.89\n60668efd-bcc5-4aec-b403-8cea6649ea20,medium,50,0.5,100.0,0.93,22,1,25000.0,Jeffrey Cooper,47,Jayville,2025-09-17,25000,0.93\n1d3896b8-b841-41d8-91d8-f51df8b53c9b,low,5,0.05,30.0,0.58,39,3,15000.0,Jason Miller III,65,Randyberg,2025-05-01,10000,0.58\n"
+      },
+      "error": null
+    }
+  ]
+}
