@@ -1,52 +1,41 @@
-import { useEffect } from "react";
-import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
+import { useState } from 'react';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { Toaster } from '@/components/ui/sonner';
+import Dashboard from './pages/Dashboard';
+import DataGeneration from './pages/DataGeneration';
+import RiskAnalysis from './pages/RiskAnalysis';
+import FraudDetection from './pages/FraudDetection';
+import CreditRecommendations from './pages/CreditRecommendations';
+import TransactionAnalytics from './pages/TransactionAnalytics';
+import Reports from './pages/Reports';
+import Sidebar from './components/Sidebar';
+import '@/App.css';
 
 function App() {
+  const [darkMode, setDarkMode] = useState(false);
+
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
+    <div className={darkMode ? 'dark' : ''}>
+      <div className="min-h-screen bg-background text-foreground">
+        <BrowserRouter>
+          <div className="flex">
+            <Sidebar darkMode={darkMode} setDarkMode={setDarkMode} />
+            <main className="flex-1 ml-0 lg:ml-64">
+              <Routes>
+                <Route path="/" element={<Dashboard />} />
+                <Route path="/data-generation" element={<DataGeneration />} />
+                <Route path="/risk-analysis" element={<RiskAnalysis />} />
+                <Route path="/fraud-detection" element={<FraudDetection />} />
+                <Route path="/credit-recommendations" element={<CreditRecommendations />} />
+                <Route path="/transaction-analytics" element={<TransactionAnalytics />} />
+                <Route path="/reports" element={<Reports />} />
+                <Route path="*" element={<Navigate to="/" replace />} />
+              </Routes>
+            </main>
+          </div>
+        </BrowserRouter>
+        <Toaster position="top-right" richColors />
+      </div>
     </div>
   );
 }
