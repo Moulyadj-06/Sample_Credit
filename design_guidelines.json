@@ -1,0 +1,148 @@
+{
+  "identity": {
+    "name": "CreditRisk.AI",
+    "archetype": "Swiss & High-Contrast",
+    "vibe": "Authoritative, Precise, Predictive",
+    "principles": [
+      "Data is the Art: Charts and metrics are the heroes.",
+      "Control Room Density: High information density, but organized.",
+      "Signal over Noise: Color is used ONLY for status (Risk/Safe/Action).",
+      "Instant Clarity: No decorative gradients, just functional contrast."
+    ]
+  },
+  "typography": {
+    "primary_font": "IBM Plex Sans",
+    "heading_font": "Chivo",
+    "mono_font": "JetBrains Mono",
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl font-semibold tracking-tight",
+      "h3": "text-2xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm text-muted-foreground",
+      "mono": "font-mono text-xs tracking-wide"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@300;400;700;900&family=IBM+Plex+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#F8FAFC",
+      "foreground": "#0F172A",
+      "card": "#FFFFFF",
+      "card_foreground": "#0F172A",
+      "primary": "#0F172A",
+      "primary_foreground": "#F8FAFC",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#0F172A",
+      "muted": "#F1F5F9",
+      "muted_foreground": "#64748B",
+      "accent": "#F1F5F9",
+      "accent_foreground": "#0F172A",
+      "destructive": "#EF4444",
+      "destructive_foreground": "#F8FAFC",
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "ring": "#0F172A"
+    },
+    "risk_levels": {
+      "high": "#DC2626",
+      "medium": "#F59E0B",
+      "low": "#10B981",
+      "neutral": "#3B82F6"
+    },
+    "charts": {
+      "chart_1": "#0F172A",
+      "chart_2": "#3B82F6",
+      "chart_3": "#10B981",
+      "chart_4": "#F59E0B",
+      "chart_5": "#EF4444"
+    }
+  },
+  "layout": {
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-4 gap-4 p-4 md:p-6",
+    "marketing_grid": "grid grid-cols-1 md:grid-cols-12 gap-8 p-8 md:p-12",
+    "container": "max-w-7xl mx-auto",
+    "spacing": {
+      "section_gap": "py-12 md:py-24",
+      "component_gap": "gap-6"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "bg-card border border-border/60 shadow-sm hover:shadow-md transition-all duration-200",
+      "header": "p-6 border-b border-border/40",
+      "content": "p-6"
+    },
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 rounded-md font-medium transition-colors",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-4 py-2 rounded-md font-medium transition-colors",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 rounded-md font-medium transition-colors",
+      "destructive": "bg-destructive text-destructive-foreground hover:bg-destructive/90 h-10 px-4 py-2 rounded-md font-medium transition-colors"
+    },
+    "inputs": {
+      "style": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "badges": {
+      "high_risk": "bg-red-100 text-red-700 border-red-200 hover:bg-red-100",
+      "medium_risk": "bg-amber-100 text-amber-700 border-amber-200 hover:bg-amber-100",
+      "low_risk": "bg-emerald-100 text-emerald-700 border-emerald-200 hover:bg-emerald-100"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "bg-white/80 backdrop-blur-md border border-white/20 shadow-lg",
+    "tracing_beam": "relative overflow-hidden before:absolute before:inset-0 before:bg-gradient-to-r before:from-transparent before:via-primary/10 before:to-transparent before:translate-x-[-100%] hover:before:animate-[shimmer_1.5s_infinite]",
+    "grid_background": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+  },
+  "motion": {
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 20 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -20 },
+      "transition": { "duration": 0.3, "ease": "easeOut" }
+    },
+    "chart_entry": {
+      "initial": { "opacity": 0, "scale": 0.95 },
+      "animate": { "opacity": 1, "scale": 1 },
+      "transition": { "duration": 0.5, "delay": 0.2 }
+    }
+  },
+  "image_urls": {
+    "login_background": "https://images.pexels.com/photos/30767247/pexels-photo-30767247.jpeg",
+    "dashboard_empty_state": "https://images.pexels.com/photos/6289173/pexels-photo-6289173.jpeg",
+    "report_cover": "https://images.pexels.com/photos/14530324/pexels-photo-14530324.jpeg"
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'recharts', 'framer-motion', 'lucide-react', 'clsx', 'tailwind-merge' immediately.",
+    "2. FONTS: Add the Google Fonts import to 'index.css' at the very top.",
+    "3. LAYOUT: Use the 'Control Room' grid for the main dashboard. It must be dense. Use 'col-span' effectively to highlight key metrics.",
+    "4. CHARTS: Use Recharts. Customize the 'Tooltip' to use the 'glassmorphism' style defined above. Do not use default tooltips.",
+    "5. RISK SCORING: When displaying risk scores, use the specific color codes (Red/Amber/Emerald). Do not use generic colors.",
+    "6. DATA GENERATION: Create a dedicated 'DataGen' component that visualizes the generation process (e.g., a progress bar or a terminal-like log) to make it feel technical.",
+    "7. EXPORT: For the export functionality, create a clean, print-friendly layout using a hidden div that is rendered only when generating PDF.",
+    "8. TESTIDS: Add 'data-testid' to every interactive element (buttons, inputs, chart segments).",
+    "9. NAVIGATION: Create a sidebar navigation for the dashboard. It should be collapsible on mobile.",
+    "10. DARK MODE: Implement a toggle. In dark mode, ensure the background is #0F172A and cards are #1E293B."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
